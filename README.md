@@ -112,3 +112,9 @@ python3 generate.py https://github.com/tree-sitter/tree-sitter-go
 > ```
 
 3. You can submit a pull request with the updated `regist.json`.
+
+## Tag ordering
+
+Tags are sorted in descending order using Git's `--sort=-version:refname`. This generally keeps version-style tags (e.g. `v0.25.0`, `v0.20.0`, `v0.19.1`) in descending order.
+
+However, Git's version sorting is not a strict Semantic Versioning sort. It compares the entire tag name, including any prefixes. For example, a tag named `rust-0.19.1` may appear after a tag named `v0.1.0`, even though its version would otherwise place it above them.
