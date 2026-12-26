@@ -3,7 +3,7 @@
     "v0.25.0": {
       "hash": "6048bfc6e5238eaf062c2221bd934489c39fbb61",
       "language_version": {
-        "src": 15
+        "src/parser.c": 15
       }
     },
     "v0.23.4": {
