@@ -1,0 +1,809 @@
+{
+  "https://github.com/tree-sitter/tree-sitter-go": {
+    "v0.25.0": {
+      "hash": "6048bfc6e5238eaf062c2221bd934489c39fbb61",
+      "language_version": {
+        "src": 15
+      }
+    },
+    "v0.23.4": {
+      "hash": "3c3775faa968158a8b4ac190a7fda867fd5fb748",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.3": {
+      "hash": "5f564e3d6c85c1caa311227448a9839532013840",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.2": {
+      "hash": "3e0062a534859b0c2f0ef7dc4fb6d11f8a0903c3",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.1": {
+      "hash": "81a11f8252998ee6b98d59e6da91fc307491e53d",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.0": {
+      "hash": "6204b7308a32e991a8daed2e9895a90be55a510a",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.21.2": {
+      "hash": "f3904998a3cbe7bffb1dead89542b91509b4a53a",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.21.1": {
+      "hash": "37213efe98a1824f47e509fc9b5d72d412e94c39",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.21.0": {
+      "hash": "5c0024cfbb10f0a6b54ed4b14dc5acadacd19b61",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.0": {
+      "hash": "bb7be3a5f869cb956809a50bb6e2d0c95f147085",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.19.1": {
+      "hash": "9f456f971f9a25e1312ebdf4efddb1609111b67a",
+      "language_version": {
+        "src/parser.c": 13
+      }
+    },
+    "v0.19.0": {
+      "hash": "c94b00f8f9a09ef04e6226cd0c7f5c36f8bb4f37",
+      "language_version": {
+        "src/parser.c": 13
+      }
+    },
+    "v0.16.1": {
+      "hash": "c03e250fe4b4021b0a0c81cf63b143371987ad40",
+      "language_version": {
+        "src/parser.c": 11
+      }
+    },
+    "v0.16.0": {
+      "hash": "09739e1aba4c57a513c2c7d990df1928a87c8d91",
+      "language_version": {
+        "src/parser.c": 11
+      }
+    },
+    "v0.15.1": {
+      "hash": "6af8182e96c0bf3cc6b4bd8caba9a39eee2f068a",
+      "language_version": {
+        "src/parser.c": 10
+      }
+    },
+    "v0.15.0": {
+      "hash": "38dfd98dcf3d0149e11fc5d263a293e9db21d573",
+      "language_version": {
+        "src/parser.c": 10
+      }
+    },
+    "v0.13.3": {
+      "hash": "bdfd1f63179acc14de43e6f13f993567e24638bb",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.2": {
+      "hash": "3cb4877165039707c9988b9bd36952a5907708e3",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.1": {
+      "hash": "8f83e7534477ea47b364ae898f039ac48c481ce2",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.0": {
+      "hash": "cd7f3b458a301012a7609a43d4fbee75649dd982",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.12.0": {
+      "hash": "d15de57d5b462ee11c14bfc33a17d273a4fc8a81",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.11.0": {
+      "hash": "418fc6e2b2657a37b8fbb4f3ebb70440006f9b58",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.8.0": {
+      "hash": "cc1f995ee9100bb1b98ea4df013c7d4591209c9c",
+      "language_version": {
+        "src/parser.c": 6
+      }
+    },
+    "v0.7.3": {
+      "hash": "bd93574fa734f8924ad4927267fe164928d42333",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.7.2": {
+      "hash": "24029a752fc47dabf2e4c32c2659b2cb61098df8",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.7.1": {
+      "hash": "b5a5c3ce3f689634709fb52934910943559789d0",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.7.0": {
+      "hash": "73f09b9b7a8b8256a611596e44e327301c5c1962",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.6.1": {
+      "hash": "6750dab78eb5bb4e7c3e620838535ccf05b63c08",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.6.0": {
+      "hash": "82c7b74be921f9adebd4c3fcf566bb225d805225",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.5.1": {
+      "hash": "046c6c844d88e4b056f2549d1068e88c4f730050",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.5.0": {
+      "hash": "a262ee68f994743c829523b10128d51997a4d676",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.4": {
+      "hash": "43bf407b8433de4bab1685147dc48bbc48ba8bdf",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.3": {
+      "hash": "e73294626bfcfa5d818925b98ceeb52b2c2f1dcc",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.1": {
+      "hash": "57a3b2ce6b0e44d673b600f7b9ec0cc2a13f95db",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.0": {
+      "hash": "de312eaf572a5f35b905384c128c2239e45a6571",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.3.0": {
+      "hash": "3d57d649d049e3c8a66ee2b46c7886d0d34aa349",
+      "language_version": {
+        "src/parser.c": 3
+      }
+    },
+    "v0.2.0": {
+      "hash": "af7f7a597789d0501be786268fc59b110fc327f9",
+      "language_version": {
+        "src/parser.c": 2
+      }
+    },
+    "v0.1.4": {
+      "hash": "c9a7539122442d7f14d1af868b19fea002711e7b",
+      "language_version": {
+        "src/parser.c": 1
+      }
+    },
+    "v0.1.3": {
+      "hash": "c2ba176ebf7b1bc06345c8f1b91b5220c154e2d3",
+      "language_version": {
+        "src/parser.c": 1
+      }
+    },
+    "v0.1.2": {
+      "hash": "b60e5cbc723adfeb6781ecbef76be2348fc7f34f",
+      "language_version": {
+        "src/parser.c": 0
+      }
+    },
+    "v0.1.1": {
+      "hash": "6a66775ed721873dc6b069d6d37da623cb35cb75",
+      "language_version": {
+        "src/parser.c": 0
+      }
+    },
+    "v0.1.0": {
+      "hash": "2b92841011170f7d050f1723be86d074d5396234",
+      "language_version": {
+        "src/parser.c": 0
+      }
+    },
+    "rust-0.19.1": {
+      "hash": "58d7eada6568e79ea62fc0e61945a2c2181ea32e",
+      "language_version": {
+        "src/parser.c": 13
+      }
+    }
+  },
+  "https://github.com/tree-sitter-grammars/tree-sitter-markdown": {
+    "v0.5.4": {
+      "hash": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 15,
+        "tree-sitter-markdown/src/parser.c": 15
+      }
+    },
+    "v0.5.3": {
+      "hash": "f969cd3ae3f9fbd4e43205431d0ae286014c05b5",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 15,
+        "tree-sitter-markdown/src/parser.c": 15
+      }
+    },
+    "v0.5.2": {
+      "hash": "aca7767daa8bbe3daddafc312c34be88383c828b",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 15,
+        "tree-sitter-markdown/src/parser.c": 15
+      }
+    },
+    "v0.5.1": {
+      "hash": "2dfd57f547f06ca5631a80f601e129d73fc8e9f0",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 15,
+        "tree-sitter-markdown/src/parser.c": 15
+      }
+    },
+    "v0.5.0": {
+      "hash": "afaa4138517363362f54c89330c9d79391e81168",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 15,
+        "tree-sitter-markdown/src/parser.c": 15
+      }
+    },
+    "v0.4.1": {
+      "hash": "413285231ce8fa8b11e7074bbe265b48aa7277f9",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.4.0": {
+      "hash": "192407ab5a24bfc24f13332979b5e7967518754a",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.3.2": {
+      "hash": "1c8dea73bc0c996d92dd9ebc30dd388716b1c5db",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.3.1": {
+      "hash": "c25b6354120182f1e0d5caa52f717b097a7e46a3",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.3.0": {
+      "hash": "a3481e1db0b5f9aecfa7124d362a6485286a8e72",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.2.3": {
+      "hash": "62516e8c78380e3b51d5b55727995d2c511436d8",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.2.2": {
+      "hash": "5520eaa328d41f6817b86c1da7b4d87c705a64a8",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.2.1": {
+      "hash": "b2f01981a76e3251f5b660378136c248ed106b81",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.2.0": {
+      "hash": "e885e82ffca45554328f457b9e09a693266b7ace",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.1.7": {
+      "hash": "7ce4c69fe92d1c10225e3d1b3676c87dd9427b45",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.1.6": {
+      "hash": "aaf76797aa8ecd9a5e78e0ec3681941de6c945ee",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 14,
+        "tree-sitter-markdown/src/parser.c": 14
+      }
+    },
+    "v0.1.5": {
+      "hash": "fa6bfd51727e4bef99f7eec5f43947f73d64ea7d",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 13,
+        "tree-sitter-markdown/src/parser.c": 13
+      }
+    },
+    "v0.1.4": {
+      "hash": "4f223897509a7ede9ff4a1fcddeba47a362864cc",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 13,
+        "tree-sitter-markdown/src/parser.c": 13
+      }
+    },
+    "v0.1.3": {
+      "hash": "6138ee0c0d0ddafc4bf0e25728b73f902bbf2c98",
+      "language_version": {
+        "tree-sitter-markdown-inline/src/parser.c": 13,
+        "tree-sitter-markdown/src/parser.c": 13
+      }
+    }
+  },
+  "https://github.com/tree-sitter/tree-sitter-json": {
+    "v0.24.8": {
+      "hash": "ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.7": {
+      "hash": "8788e72702a39f63103d6385c2bf56f16bee2564",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.6": {
+      "hash": "4fa51a0a5397cee21951fc7f3a1874fca804f2e0",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.5": {
+      "hash": "2f22d4a64883ba2a9cdf37988893723a98d31833",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.4": {
+      "hash": "87b9ea05f3a7e340755b0e8290da5b40b36f3816",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.3": {
+      "hash": "31229954b06a57a84f0ca4a129e0ea57989e47b5",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.2": {
+      "hash": "386daf9cbc2ca408026a609059dd92caea4461d7",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.1": {
+      "hash": "f2503f1c437fe24560876557868ac94c9cfd3216",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.24.0": {
+      "hash": "2b89c439ffffcae6588e8a84299d0a59c57bab2b",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.0": {
+      "hash": "8bfdb43f47ad805bb1ce093203cfcbaa8ed2c571",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.21.0": {
+      "hash": "80e623c2165887f9829357acfa9c0a0bab34a3cd",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.2": {
+      "hash": "0f4d6f4d3edf6535d4bce1d27c011b1ec39a2b48",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.1": {
+      "hash": "9d2ce54fa34e1cf826d8d7af67cd97d535e0b5ba",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.19.0": {
+      "hash": "e550d798aee9bd50ef4529d1da75ae8c8154d601",
+      "language_version": {
+        "src/parser.c": 13
+      }
+    },
+    "v0.16.0": {
+      "hash": "0516aeee3de7752a58a4ad8bac3c0e4bb131ecf1",
+      "language_version": {
+        "src/parser.c": 11
+      }
+    },
+    "v0.15.1": {
+      "hash": "e56f105809a2975412e0c445ab72d8c94dc9a0e2",
+      "language_version": {
+        "src/parser.c": 10
+      }
+    },
+    "v0.14.0": {
+      "hash": "75f202c11eec2a8618462ba792e1663c69c8ca8e",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.1": {
+      "hash": "0767bda5d9dedba0b0723ff3fdb301856fb88ba1",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.0": {
+      "hash": "909faa4d367e762da937cb4d6f93ca6fa62f8689",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.11.0": {
+      "hash": "c06bccb9c878e568abf594b437d086b7f98dc4a2",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.7.0": {
+      "hash": "7995598adfc80d8ff8ace639a63aea140eddcca4",
+      "language_version": {
+        "src/parser.c": 6
+      }
+    },
+    "v0.6.0": {
+      "hash": "ff851fc4e101ae9c416bdea1a92e4549d779ab8a",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.5.1": {
+      "hash": "04d838998aa6285f18d48be03df01cbbe3083fab",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.5.0": {
+      "hash": "4a8915fb6cd8a9f61b3232ff45e670b7143df6af",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.1": {
+      "hash": "8f06238c9eab82e0fd6e0e1d45cc6b471c9b518d",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.1.0": {
+      "hash": "5b3491dfbd16acf32892f1dd09164ed2f4906427",
+      "language_version": {
+        "src/parser.c": 3
+      }
+    }
+  },
+  "https://github.com/tree-sitter/tree-sitter-bash": {
+    "v0.25.1": {
+      "hash": "a06c2e4415e9bc0346c6b86d401879ffb44058f7",
+      "language_version": {
+        "src/parser.c": 15
+      }
+    },
+    "v0.25.0": {
+      "hash": "56b54c61fb48bce0c63e3dfa2240b5d274384763",
+      "language_version": {
+        "src/parser.c": 15
+      }
+    },
+    "v0.23.3": {
+      "hash": "487734f87fd87118028a65a4599352fa99c9cde8",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.2": {
+      "hash": "c7c7b38e8834d1dcb09135e01ae79825f4c77789",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.1": {
+      "hash": "7f54376c8090cc55f41b4f15f984323f255a4ef8",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.23.0": {
+      "hash": "cde3bcf10649ef1ab368d0461df16d1137e8d902",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.21.0": {
+      "hash": "f3f26f47a126797c011c311cec9d449d855c3eab",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.5": {
+      "hash": "96e7af3c9c8cacb1fa3180948b6b5e91d7850105",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.4": {
+      "hash": "1479a4030f1a399c253aee02097576d4af46f23a",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.3": {
+      "hash": "ec6134700df993bd8c801eb18f24c75209fafbf4",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.2": {
+      "hash": "e7bb50e997707dfac877e4ed21277224b13e29db",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.1": {
+      "hash": "7130282f23335056cc82d3be5523e8a637f32f28",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.20.0": {
+      "hash": "5ef92db8cac0c4a3a9b2e67ad4cf6cce93bc9451",
+      "language_version": {
+        "src/parser.c": 14
+      }
+    },
+    "v0.19.0": {
+      "hash": "df0f7bcd72c2a6632f8a15c0ba88972ec5e96878",
+      "language_version": {
+        "src/parser.c": 13
+      }
+    },
+    "v0.16.1": {
+      "hash": "27d6d2e2a6102c5da4e81644b1d4d05cedbcb391",
+      "language_version": {
+        "src/parser.c": 11
+      }
+    },
+    "v0.16.0": {
+      "hash": "01e822f7879bf8ff8176cc5b501afc764357670d",
+      "language_version": {
+        "src/parser.c": 10
+      }
+    },
+    "v0.15.0": {
+      "hash": "0e665061b96a6728f63d5c470ccdce8d78a1ef13",
+      "language_version": {
+        "src/parser.c": 10
+      }
+    },
+    "v0.13.9": {
+      "hash": "126ce7f33568873567ae11162fa97f5a1c46d92b",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.8": {
+      "hash": "5623985e1fc4c7ddcd0492aaf72064bced018064",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.7": {
+      "hash": "5de1d7c7dc1d39753bdd51efc0c5f25456633404",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.6": {
+      "hash": "0ca10c240380f4407f67c0ae69d6eaf3366145d3",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.5": {
+      "hash": "654dd959c4cd45064522764bb9a2c81a114ebd6c",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.4": {
+      "hash": "b3eeff308ef6b907648a313981353d8c578a6a92",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.3": {
+      "hash": "dc4b94f029fcd862af36021bc041278c0e420878",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.2": {
+      "hash": "d4beb7dfe05709cb75ac6f8627468777c029f402",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.1": {
+      "hash": "997d60b9adf8b29f3ca83c6309f334697b489261",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.13.0": {
+      "hash": "a7ce80aca53c82e5e80914e7381ebeacab3983eb",
+      "language_version": {
+        "src/parser.c": 9
+      }
+    },
+    "v0.12.0": {
+      "hash": "5b1f106cc0f2295bde23f0ce2a67c29d64ca7c49",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.11.2": {
+      "hash": "3f49aee088a4dc042fb7e0af0dceb467dbc84258",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.11.1": {
+      "hash": "a67832ae168e919c962349bb78db35f6d03e12ec",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.11.0": {
+      "hash": "9cbd47119a2ec1f9972ee495002359a48c5c121d",
+      "language_version": {
+        "src/parser.c": 8
+      }
+    },
+    "v0.6.0": {
+      "hash": "c0a9171d3db6857c65a3e2f06014ab62a8f23db7",
+      "language_version": {
+        "src/parser.c": 6
+      }
+    },
+    "v0.5.5": {
+      "hash": "2be730b56c372d3e510b3cc23c85c17293e4d8d0",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.5.4": {
+      "hash": "b68cfc03c15f256f3371d23e25a3d6ff4254dbe3",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.5.3": {
+      "hash": "d60b9d0f12b5e873e4cc96aa28b1c132ba7b1c27",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.5.2": {
+      "hash": "22020ce01a629f6dc4c06249ff7c5112802031c7",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.5.0": {
+      "hash": "0d52f05edda226a6afa2c747b14cb1abe300c0a9",
+      "language_version": {
+        "src/parser.c": 5
+      }
+    },
+    "v0.4.2": {
+      "hash": "d8d36e0fdb6198b83cbbaafd652e92793e237759",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.1": {
+      "hash": "d5be1c4f144dae77775cf7bf19aecd72e723cae9",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.4.0": {
+      "hash": "e6e4c35462548aa0fd5b668cf6838fc8037a59e3",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.3.0": {
+      "hash": "a1d549e021e5dff036b4c826871b6b00dba2f831",
+      "language_version": {
+        "src/parser.c": 4
+      }
+    },
+    "v0.2.2": {
+      "hash": "52f65c7da54e0ca5e3c81fd297ab36e262aa234f",
+      "language_version": {
+        "src/parser.c": 3
+      }
+    }
+  }
+}
