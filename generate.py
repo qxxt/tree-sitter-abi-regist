@@ -1,19 +1,20 @@
-from urllib.parse import quote, urlencode
-from tempfile import TemporaryDirectory,  NamedTemporaryFile
-import subprocess
-import json
-import re
-from io import TextIOWrapper, StringIO
-from urllib.request import Request, urlopen
-import os
 import argparse
-from pathlib import Path
+import json
+import os
+import re
+import subprocess
 import warnings
+from io import StringIO, TextIOWrapper
+from pathlib import Path
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from urllib.parse import quote, urlencode
+from urllib.request import Request, urlopen
 
 JSON_FILE = "regist.json"
 TIMEOUT = 60
 LANGUAGE_VERSION_RE = re.compile(r"^\s*#\s*define\s+LANGUAGE_VERSION\s+(\d+)\b")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
+NO_API = False
 
 def save2file (data):
     with NamedTemporaryFile(
@@ -44,6 +45,9 @@ def parse_language_version(buffio):
     return 0
 
 def get_api_url (repo, parser_c, tag):
+    if NO_API:
+        return None
+    
     if repo.startswith("https://github.com/"):
         return "https://api.github.com/repos/{}/contents/{}?{}".format(
             repo.removeprefix("https://github.com/"),
