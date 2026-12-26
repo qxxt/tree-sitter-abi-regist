@@ -99,5 +99,16 @@ To update the registry:
 ```sh
 python3 generate.py <repo> # eg https://github.com/tree-sitter/tree-sitter-go
 ```
+2. Run the generator with a repository URL:
+
+```sh
+python3 generate.py https://github.com/tree-sitter/tree-sitter-go
+```
+
+> **Note:** The GitHub API has rate limits (60 per hour for unauthenticated API requests). You can provide a GitHub personal access token through `GITHUB_TOKEN` to increase your API requests:
+>
+> ```sh
+> GITHUB_TOKEN=YOUR_GITHUB_TOKEN python3 generate.py https://github.com/tree-sitter/tree-sitter-go
+> ```
 
 3. You can submit a pull request with the updated `regist.json`.
