@@ -10,10 +10,30 @@ This registry aims to make that easier by collecting ABI information from Tree-s
 
 The table below gives a quick overview of which releases use each ABI version.
 
-| Repo / parser path | ABI 14 | ABI 15 |
-|---|---|---|
-| [tree-sitter-go](https://github.com/tree-sitter/tree-sitter-go) | `v0.23.4` | `v0.25.0` |
-| [tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | — | `v0.5.4` |
+| Repository | ABI 15 | ABI 14 | ABI 13 |
+| --- | --- | --- | --- |
+| [https://github.com/tree-sitter/tree-sitter-go](https://github.com/tree-sitter/tree-sitter-go) | `v0.25.0` | `v0.23.4` | `v0.19.1` |
+| [https://github.com/tree-sitter-grammars/tree-sitter-markdown](https://github.com/tree-sitter-grammars/tree-sitter-markdown) | `v0.5.4` | `v0.4.1` | `v0.1.5` |
+| [https://github.com/tree-sitter/tree-sitter-json](https://github.com/tree-sitter/tree-sitter-json) | --- | `v0.24.8` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-bash](https://github.com/tree-sitter/tree-sitter-bash) | `v0.25.1` | `v0.23.3` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-c](https://github.com/tree-sitter/tree-sitter-c) | `v0.24.2` | `v0.23.6` | `v0.20.2` |
+| [https://github.com/tree-sitter/tree-sitter-cpp](https://github.com/tree-sitter/tree-sitter-cpp) | --- | `v0.23.4` | `v0.20.0` |
+| [https://github.com/tree-sitter/tree-sitter-css](https://github.com/tree-sitter/tree-sitter-css) | `v0.25.0` | `v0.23.2` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-html](https://github.com/tree-sitter/tree-sitter-html) | --- | `v0.23.2` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-java](https://github.com/tree-sitter/tree-sitter-java) | --- | `v0.23.5` | `v0.20.1` |
+| [https://github.com/tree-sitter/tree-sitter-javascript](https://github.com/tree-sitter/tree-sitter-javascript) | `v0.25.0` | `v0.23.1` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-php](https://github.com/tree-sitter/tree-sitter-php) | `v0.26.0` | `v0.23.12` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-python](https://github.com/tree-sitter/tree-sitter-python) | `v0.25.0` | `v0.23.6` | `v0.20.2` |
+| [https://github.com/tree-sitter/tree-sitter-regex](https://github.com/tree-sitter/tree-sitter-regex) | `v0.25.0` | `v1.0.0` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-ruby](https://github.com/tree-sitter/tree-sitter-ruby) | --- | `v0.23.1` | `v0.19.0` |
+| [https://github.com/tree-sitter/tree-sitter-rust](https://github.com/tree-sitter/tree-sitter-rust) | `v0.24.2` | `v0.23.3` | `v0.20.1` |
+| [https://github.com/tree-sitter/tree-sitter-typescript](https://github.com/tree-sitter/tree-sitter-typescript) | --- | `v0.23.2` | `v0.20.1` |
+| [https://github.com/tree-sitter-grammars/tree-sitter-lua](https://github.com/tree-sitter-grammars/tree-sitter-lua) | `v0.5.0` | `v0.3.0` | `v0.0.15` |
+| [https://github.com/tree-sitter-grammars/tree-sitter-yaml](https://github.com/tree-sitter-grammars/tree-sitter-yaml) | --- | `v0.7.2` | --- |
+| [https://github.com/tree-sitter-grammars/tree-sitter-toml](https://github.com/tree-sitter-grammars/tree-sitter-toml) | --- | `v0.7.0` | --- |
+| [https://github.com/tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) | --- | `v1.2.0` | --- |
+| [https://github.com/tree-sitter-grammars/tree-sitter-xml](https://github.com/tree-sitter-grammars/tree-sitter-xml) | --- | `v0.7.0` | --- |
+| [https://github.com/tree-sitter-grammars/tree-sitter-make](https://github.com/tree-sitter-grammars/tree-sitter-make) | --- | `v1.1.1` | `v1.0.0` |
 
 This table is only a quick reference. See [`regist.json`](https://raw.githubusercontent.com/qxxt/tree-sitter-abi-regist/refs/heads/master/regist.json) for the full list of recorded releases.
 
